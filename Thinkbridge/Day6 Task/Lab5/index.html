@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day6 - Web Keywords Reference</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🌸 Web Keywords Reference</h1>
+    <p>A delightful guide to HTML, CSS & JavaScript basics</p>
+    <input type="text" id="searchBox" placeholder="🔍 Search keywords...">
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <nav>
+    <button class="tab active" data-category="html">HTML</button>
+    <button class="tab" data-category="css">CSS</button>
+    <button class="tab" data-category="js">JavaScript</button>
+    <button class="tab" data-category="concepts">Concepts</button>
+  </nav>
+
+  <main id="keywordsContainer">
+    <!-- Cards will be injected by JavaScript -->
+  </main>
+
+  <aside id="tipBox">
+    💡 Did you know? <span id="tipText"></span>
+  </aside>
+
+  <footer>
+    Made with ❤️ for ThinkBridge Day6 Assignment
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

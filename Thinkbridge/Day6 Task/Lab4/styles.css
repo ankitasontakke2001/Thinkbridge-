@@ -1,0 +1,85 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  margin: 0;
+  padding: 0;
+  color: #111827;
+}
+
+header {
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(to right, #06b6d4, #3b82f6);
+  color: white;
+}
+
+header input {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: none;
+  width: 60%;
+  max-width: 400px;
+}
+
+/* Tabs */
+nav {
+  margin-top: 1rem;
+}
+.tab {
+  padding: 0.5rem 1rem;
+  margin: 0.25rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: white;
+  color: #111827;
+  transition: background 0.3s, transform 0.3s;
+}
+.tab:hover {
+  background: #e0f2fe;
+  transform: scale(1.05);
+}
+.tab.active {
+  background: #111827;
+  color: white;
+}
+
+/* Keyword list */
+.keywords {
+  list-style: none;
+  padding: 1rem;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.keywords li {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.keywords li:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+
+.keywords h3 {
+  margin: 0 0 0.5rem;
+  color: #2563eb;
+}
+.keywords p {
+  margin: 0.25rem 0;
+  color: #374151;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #f1f5f9;
+  color: #6b7280;
+}

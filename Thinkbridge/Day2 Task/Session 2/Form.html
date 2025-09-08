@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Signup Form</title>
+  <link rel="stylesheet" href="Form.css">
+</head>
+<body>
+  <main class="container">
+    <h1 id="form-title">Signup Form</h1>
+    <form id="signupForm" aria-labelledby="form-title" novalidate>
+      
+      <!-- Username -->
+      <div class="input-group">
+        <label for="username">Username <span aria-hidden="true">*</span></label>
+        <input 
+          type="text" 
+          id="username" 
+          name="username" 
+          placeholder="Enter username" 
+          required 
+          aria-required="true">
+      </div>
+
+      <!-- Email -->
+      <div class="input-group">
+        <label for="email">Email <span aria-hidden="true">*</span></label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="Enter email" 
+          required 
+          aria-required="true" 
+          aria-describedby="emailHelp">
+        <small id="emailHelp">We'll never share your email with anyone else.</small>
+      </div>
+      <!-- Mobile Number -->
+      <div class="input-group">
+        <label for="mobile">Mobile Number <span aria-hidden="true">*</span></label>
+        <input 
+          type="tel" 
+          id="mobile" 
+          name="mobile" 
+          placeholder="Enter mobile number" 
+          pattern="[0-9]{10}" 
+          maxlength="10"
+          required 
+          aria-required="true"
+          aria-describedby="mobileHelp">
+        <small id="mobileHelp">Enter a valid 10-digit mobile number.</small>
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <label for="password">Password <span aria-hidden="true">*</span></label>
+        <input 
+          type="password" 
+          id="password" 
+          name="password" 
+          placeholder="Enter password" 
+          minlength="6" 
+          required 
+          aria-required="true" 
+          aria-describedby="passwordHelp">
+        <small id="passwordHelp">Password must be at least 6 characters long.</small>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="input-group">
+        <label for="confirmPassword">Confirm Password <span aria-hidden="true">*</span></label>
+        <input 
+          type="password" 
+          id="confirmPassword" 
+          name="confirmPassword" 
+          placeholder="Confirm password" 
+          required 
+          aria-required="true">
+      </div>
+
+      <!-- Gender -->
+      <fieldset class="input-group">
+        <legend>Gender <span aria-hidden="true">*</span></legend>
+        <label>
+          <input type="radio" name="gender" value="male" required aria-required="true">
+          Male
+        </label>
+        <label>
+          <input type="radio" name="gender" value="female">
+          Female
+        </label>
+        <label>
+          <input type="radio" name="gender" value="other">
+          Other
+        </label>
+      </fieldset>
+
+      <!-- Address -->
+      <div class="input-group">
+        <label for="address">Address <span aria-hidden="true">*</span></label>
+        <textarea 
+          id="address" 
+          name="address" 
+          placeholder="Enter your address" 
+          rows="3" 
+          required 
+          aria-required="true"></textarea>
+      </div>
+
+      <!-- Location -->
+      <div class="input-group">
+        <label for="location">Location <span aria-hidden="true">*</span></label>
+        <select id="location" name="location" required aria-required="true">
+          <option value="" disabled selected>Select your location</option>
+          <option value="india">India</option>
+          <option value="usa">USA</option>
+          <option value="uk">UK</option>
+          <option value="australia">Australia</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit">Submit</button>
+
+      <!-- Accessible message -->
+      <p id="message" role="alert" aria-live="polite" tabindex="-1"></p>
+    </form>
+  </main>
+
+  <script src="Form.js"></script>
+</body>
+</html>

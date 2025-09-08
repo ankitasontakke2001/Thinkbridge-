@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Create Account — DOM & Events Demo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="card">
+    <h1>Create your account</h1>
+    
+
+    <form id="signupForm" novalidate>
+    <div class="row">
+        <div class="field" id="f-name">
+        <label for="fullName">Full name</label>
+        <input id="fullName" name="fullName" placeholder="Ankita Sontakke" />
+        <div class="error">Please enter your full name (min 3 characters).</div>
+        </div>
+        <div class="field" id="f-username">
+        <label for="username">Username</label>
+        <input id="username" name="username" placeholder="ankita_01" />
+        <div class="hint muted" id="userHint">Only letters, numbers, underscores. 3–16 chars.</div>
+        <div class="error">Username invalid or already taken.</div>
+        </div>
+    </div>
+
+    <div class="field" id="f-email">
+        <label for="email">Email</label>
+        <input id="email" name="email" placeholder="you@example.com" />
+        <div class="error">Enter a valid email address.</div>
+    </div>
+
+    <div class="row">
+        <div class="field" id="f-password">
+        <label for="password">Password</label>
+        <div class="pw-wrap">
+            <input id="password" name="password" type="password" placeholder="••••••••" />
+            <button type="button" id="togglePw" class="pw-toggle" aria-label="Show password">Show</button>
+        </div>
+        <div class="meter" aria-hidden="true"><div id="pwBar" class="bar"></div></div>
+        <div class="hint muted" id="pwHint">Min 8 chars. Include upper, lower, number, and symbol.</div>
+        <div class="error">Password is too weak.</div>
+        </div>
+
+        <div class="field" id="f-confirm">
+        <label for="confirm">Confirm password</label>
+        <input id="confirm" name="confirm" type="password" placeholder="••••••••" />
+        <div class="error">Passwords do not match.</div>
+        </div>
+    </div>
+
+    <div class="field terms" id="f-terms">
+        <input id="terms" type="checkbox" />
+        <label for="terms" class="muted">I agree to the Terms & Privacy Policy</label>
+    </div>
+
+    <div class="actions">
+        <button class="btn" id="submitBtn" disabled>Create Account</button>
+        <button type="reset" class="btn ghost">Reset</button>
+        <span class="muted" id="formStatus" aria-live="polite"></span>
+    </div>
+
+    <div class="success" id="successBox">
+        ✅ Account created successfully!
+        <div class="summary" id="summary"></div>
+    </div>
+    </form>
+</div>
+
+<script src="dom.js"></script>
+</body>
+</html>

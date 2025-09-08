@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Boxes Demo - Accessible</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Main heading -->
+  <h1 id="page-title">CSS Box Model Demo</h1>
+
+  <!-- Box 1 section with accessible label -->
+  <section class="box" aria-labelledby="box1-title">
+    <h2 id="box1-title">Box 1</h2>
+    <p>First Box Model </p>
+  </section>
+
+  <!-- Box 2 section with higher specificity -->
+  <section class="box" id="special" aria-labelledby="box2-title">
+    <h2 id="box2-title">Box 2</h2>
+    <p>Second Box Model </p>
+  </section>
+</body>
+</html>

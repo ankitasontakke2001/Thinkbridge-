@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Layout</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header with nav -->
+  <header class="header">
+    <div class="logo">MySite</div>
+    <nav class="nav" id="navMenu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation">
+      ☰
+    </button>
+  </header>
+
+  <!-- Card Grid -->
+  <main class="container">
+    <h1>Our Cards</h1>
+    <section class="card-grid">
+      <article class="card">
+        <h2>Card 1</h2>
+        <p>This is a description for card 1.</p>
+      </article>
+      <article class="card">
+        <h2>Card 2</h2>
+        <p>This is a description for card 2.</p>
+      </article>
+      <article class="card">
+        <h2>Card 3</h2>
+        <p>This is a description for card 3.</p>
+      </article>
+      <article class="card">
+        <h2>Card 4</h2>
+        <p>This is a description for card 4.</p>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    // Toggle hamburger menu
+    const hamburger = document.getElementById("hamburgerBtn");
+    const navMenu = document.getElementById("navMenu");
+
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("show");
+    });
+  </script>
+</body>
+</html>

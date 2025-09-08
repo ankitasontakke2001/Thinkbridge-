@@ -1,0 +1,31 @@
+:root { font-family: system-ui, Arial, sans-serif; }
+body { display:grid; place-items:center; min-height:100vh; background:#f6f7fb; padding:24px; }
+.card { width:min(520px, 100%); background:#fff; padding:20px 20px 16px; border-radius:16px; box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+h1 { margin: 8px 0 4px; font-size: 1.5rem; }
+p.sub { margin:0 0 16px; color:#555; }
+.row { display:flex; gap:12px; }
+.field { margin:10px 0; flex:1; }
+label { display:block; font-size:.9rem; margin-bottom:6px; color:#333; }
+input, button, select { width:100%; padding:10px 12px; border-radius:10px; border:1px solid #ccd2e0; background:#fff; }
+input:focus { outline:none; border-color:#6b8cff; box-shadow:0 0 0 3px rgba(107,140,255,.15); }
+.hint { font-size:.8rem; color:#666; margin-top:6px; }
+.error { color:#c62828; font-size:.8rem; margin-top:6px; display:none; }
+.invalid input { border-color:#e57373; background:#fff5f5; }
+.invalid .error { display:block; }
+.muted { color:#6b7280; font-size:.85rem; }
+.terms { display:flex; gap:10px; align-items:center; }
+.terms input { width:auto; }
+.actions { display:flex; gap:10px; align-items:center; margin-top:12px; }
+.btn { cursor:pointer; border:none; background:#1f6fff; color:#fff; font-weight:600; }
+.btn[disabled] { opacity:.5; cursor:not-allowed; }
+.ghost { background:#edf2ff; color:#1f3b8b; }
+.pw-wrap { position:relative; }
+.pw-toggle { position:absolute; right:8px; top:8px; border:none; background:transparent; cursor:pointer; padding:6px; font-size:.85rem; }
+.meter { height:8px; border-radius:999px; background:#eceff5; overflow:hidden; margin-top:8px; }
+.bar { height:100%; width:0%; transition:width .25s ease; }
+.bar.w1 { width:25%; background:#e57373; }
+.bar.w2 { width:50%; background:#ffb74d; }
+.bar.w3 { width:75%; background:#64b5f6; }
+.bar.w4 { width:100%; background:#43a047; }
+.success { display:none; margin-top:14px; padding:12px; border-radius:12px; background:#ecfdf5; color:#065f46; border:1px solid #a7f3d0; }
+.summary { margin-top:10px; padding:10px; background:#f8fafc; border:1px dashed #cbd5e1; border-radius:10px; }

@@ -1,0 +1,21 @@
+/* Base styles */
+body {
+  font-family: Arial, sans-serif;
+  color: #222222; /* dark gray, passes contrast */
+  margin: 20px;
+}
+
+/* Box styling */
+.box {
+  border: 2px solid gray;
+  padding: 20px;
+  margin: 15px;
+  background-color: #f0f8ff; /* light background */
+  color: #0b3d91; /* dark blue text, passes contrast */
+}
+
+/* Special box with corrected contrast */
+#special {
+  background-color: #a50000; /* dark red */
+  color: #ffffff; /* white text, high contrast */
+}
